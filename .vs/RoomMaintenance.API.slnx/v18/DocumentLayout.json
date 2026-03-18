@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MyApp\\RoomMaintenance.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC7D76EA-E4FB-4E3F-AEF0-27D7A0B2AC52}|RoomMaintenance.Infrastructure\\RoomMaintenance.Infrastructure.csproj|c:\\myapp\\roommaintenance.api\\roommaintenance.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC7D76EA-E4FB-4E3F-AEF0-27D7A0B2AC52}|RoomMaintenance.Infrastructure\\RoomMaintenance.Infrastructure.csproj|solutionrelative:roommaintenance.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\MyApp\\RoomMaintenance.API\\RoomMaintenance.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "RoomMaintenance.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\MyApp\\RoomMaintenance.API\\RoomMaintenance.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "RoomMaintenance.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T12:08:11.571Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

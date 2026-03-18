@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RoomMaintenance.API/RoomMaintenance.API.csproj" />
+  <Project Path="RoomMaintenance.Application/RoomMaintenance.Application.csproj" />
+  <Project Path="RoomMaintenance.Domain/RoomMaintenance.Domain.csproj" />
+  <Project Path="RoomMaintenance.Infrastructure/RoomMaintenance.Infrastructure.csproj" />
+</Solution>
